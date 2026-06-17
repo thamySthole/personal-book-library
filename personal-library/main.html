@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Library</h1>
+            <button class="add-book-btn" onclick="document.getElementById('book-dialog').showModal()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                Add New Book
+            </button>
+        </header>
+
+        <main class="library-grid" id="library-grid">
+
+
+
+        </main>
+    </div>
+
+    <dialog id="book-dialog">
+        <form id="book-form" method="dialog">
+            <h2>Add New Book</h2>
+
+            <div class="input-group">
+                <label for="book-title">Book Title</label>
+                <input type="text" id="book-title" required placeholder="e.g. Dune">
+            </div>
+
+            <div class="input-group">
+                <label for="book-author">Author Name</label>
+                <input type="text" id="book-author" required placeholder="e.g. Frank Herbert">
+            </div>
+
+            <div class="input-group">
+                <label for="book-pages">Total Pages</label>
+                <input type="number" id="book-pages" required min="1" placeholder="e.g. 412">
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="book-status">
+                <label for="book-status">Mark as finished reading</label>
+            </div>
+
+            <div class="form-buttons">
+                <button type="button" class="cancel-btn"
+                    onclick="document.getElementById('book-dialog').close()">Cancel</button>
+                <button type="submit" class="submit-btn">Save to Library</button>
+            </div>
+        </form>
+    </dialog>
+    <script src="/indes.js"></script>
+
+</body>
+
+</html>
